@@ -1,0 +1,7 @@
+whisper/
+audios/
+videos/
+embedding.joblib
+output.json
+prompt.txt
+response.txt
